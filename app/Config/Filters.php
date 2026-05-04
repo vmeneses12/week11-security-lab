@@ -70,17 +70,18 @@ class Filters extends BaseFilters
      *     after: array<string, array{except: list<string>|string}>|list<string>
      * }
      */
-    public array $globals = [
-        'before' => [
-            // 'honeypot',
-            // 'csrf',
-            // 'invalidchars',
-        ],
-        'after' => [
-            // 'honeypot',
-            // 'secureheaders',
-        ],
-    ];
+   public array $globals = [
+    'before' => [
+        // 'honeypot',
+        'csrf', // <--- ADD THIS LINE
+        // 'invalidchars',
+    ],
+    'after' => [
+        'toolbar',
+        // 'honeypot',
+        // 'secureheaders',
+    ],
+];
 
     /**
      * List of filter aliases that works on a
